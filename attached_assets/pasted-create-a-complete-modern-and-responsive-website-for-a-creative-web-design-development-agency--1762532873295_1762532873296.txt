@@ -1,0 +1,62 @@
+Create a complete, modern, and responsive website for a creative web design & development agency.
+
+🧭 Purpose:
+The website should advertise us as professional website makers and digital creators. It should feel clean, futuristic, and visually engaging — something that looks premium even without having any past projects to show yet.
+
+💡 Brand Name:
+AuraForge — “Forging digital experiences.”
+
+🎨 Design Style:
+- Modern, elegant, and minimal
+- Use gradient accents (violet–blue tones)
+- Rounded corners, smooth shadows, soft motion effects
+- Light + dark theme toggle
+- Animated sections using Framer Motion or GSAP
+
+🧱 Pages & Sections:
+1. **Home Page**
+   - Hero section with heading (“We Build Stunning Websites That Convert”)
+   - Short tagline and CTA (“Let’s Build Yours”)
+   - Animated visuals or background gradient
+   - Quick highlights of services
+   - “Why Choose Us” features grid
+
+2. **Services Page**
+   - Detailed list of services (Web Design, Web Development, Branding, UI/UX, SEO)
+   - Each service in a card with an icon and short description
+
+3. **Portfolio / Projects Page**
+   - Placeholder sample projects with screenshots and descriptions (no client names)
+   - Use mock examples like “Tech Startup Landing Page”, “Ecommerce Store Demo”, etc.
+   - Filterable gallery layout
+
+4. **About Page**
+   - Short description about the agency’s mission and approach
+   - “Our Values” and “Our Process” sections
+   - Optional team section with placeholder avatars
+
+5. **Contact Page**
+   - Functional contact form (name, email, message)
+   - Form should send via EmailJS or Formspree
+   - Include contact details and map embed
+
+6. **Footer**
+   - Copyright info, quick links, and social icons
+   - Dark footer design with hover effects
+
+⚙️ Technical Stack:
+- Next.js or React (choose what’s best for deployment)
+- Tailwind CSS for styling
+- Framer Motion for animations
+- Fully responsive (mobile/tablet/desktop)
+- SEO-ready (meta tags and open graph)
+- Deployable on Vercel
+
+✨ Bonus Features (if possible):
+- Smooth scroll + reveal animations
+- Reusable component-based structure
+- Light/dark theme toggle
+- Optional blog page (with dummy posts)
+
+Final Output:
+Generate the complete codebase with all pages, routing, and components. Make sure everything runs locally and can be deployed directly on Replit or Vercel.
